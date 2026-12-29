@@ -4,4 +4,11 @@
 
 ## Propio de este proyecto
 
-(Completar: qué es, stack, cómo correr las pruebas, puertos que usa.)
+**Qué es:** el `README.md` de presentación de un perfil de GitHub. El perfil principal de Johan es
+[`johanpovedadev/johanpovedadev`](https://github.com/johanpovedadev/johanpovedadev): los cambios van primero allá.
+
+**Estructura:** solo `README.md`.
+
+**Cómo probar:** mirar la vista previa en GitHub y abrir cada enlace. Nada de logros ni cifras inventadas.
+
+**Pruebas y puertos:** no aplica.
